@@ -1,0 +1,3 @@
+22:53:05:753 [CRITICAL]	SharedConnection - Failed to open WinHTTP Session. Parametre hatalı.
+, last error code = 87 
+22:53:05:753 [ERROR]	Failed to Configure Secure Protocols. WinHTTP Incorrect Handle Type. last error code = 12018 
